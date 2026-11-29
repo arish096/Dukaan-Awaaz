@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dukaan Awaaz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Dukaan Awaaz</h1><p>Bolo, khata apne aap likh jayega</p></header>
+<main>
+  <button id="mic" aria-label="Mic dabakar boliye">🎤</button>
+  <p id="status">Mic dabakar boliye</p>
+  <p id="heard"></p>
+  <p id="reply" role="status" aria-live="polite">Try: "Ramesh ji ne 450 ka saman liya, 200 diye, baaki udhaar"</p>
+  <div id="card" hidden>
+    <div id="cardtext"></div>
+    <button id="yes">Haan, save karo</button><button id="no" class="ghost">Nahi</button>
+  </div>
+  <a id="wa" hidden target="_blank" rel="noopener">WhatsApp reminder bhejein</a>
+  <form id="typed"><input id="typebox" placeholder="Ya yahan likhiye (mic na ho to)" autocomplete="off"><button>Bhejein</button></form>
+  <form id="fallback" hidden>
+    <p>Awaaz nahi pakdi. Seedha bharein:</p>
+    <input id="fname" placeholder="Customer ka naam" required>
+    <input id="ftotal" type="number" min="1" placeholder="Total ₹" required>
+    <input id="fpaid" type="number" min="0" placeholder="Diye ₹ (0 agar kuch nahi)">
+    <button>Entry banayein</button>
+  </form>
+  <nav><button id="t1" class="tab on">Khata</button><button id="t2" class="tab">Aaj</button></nav>
+  <section id="ledger"></section>
+  <section id="today" hidden></section>
+  <button id="seed" class="ghost">Demo data bharein</button>
+  <button id="export" class="ghost">Khata CSV download</button>
+</main>
+<script src="app.js"></script>
+<script src="export.js"></script>
+</body>
+</html>
